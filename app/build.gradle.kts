@@ -31,8 +31,8 @@ android {
         applicationId = "com.sergiodev.cubalife"
         minSdk = 23
         targetSdk = 34
-        versionCode = 16
-        versionName = "2.6.1"
+        versionCode = 17
+        versionName = "2.6.2"
     }
 
     buildTypes {
