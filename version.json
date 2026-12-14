@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.6.1",
-  "message": "CubaLife 2.6.1: más historias cubanas sin repetir hasta agotar el conjunto, música automática con volumen mejorado y música de parche eliminada.",
+  "versionCode": 17,
+  "versionName": "2.6.2",
+  "message": "CubaLife 2.6.2: música ambiental al 82 % y descarga e instalación de actualizaciones desde dentro de la app.",
   "downloadUrl": "https://github.com/SergioOficial/CubaLife-Simulator/releases/latest/download/cubalife.apk",
   "patchManifestUrl": "https://raw.githubusercontent.com/SergioOficial/CubaLife-Simulator/main/patches/manifest.json"
 }
