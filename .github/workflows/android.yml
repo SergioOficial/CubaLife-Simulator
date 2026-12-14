@@ -1,7 +1,7 @@
 name: CubaLife Android APK · 2.6.1
 on:
   push:
-    branches: [main]
+    branches: [main, 'feat/navidad-mundo-persistente']
     tags: ['v*']
   workflow_dispatch:
 permissions:
