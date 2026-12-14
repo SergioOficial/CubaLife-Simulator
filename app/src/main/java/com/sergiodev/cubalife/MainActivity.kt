@@ -79,7 +79,12 @@ class MainActivity : Activity() {
         manager.query(query).use { cursor ->
             if (!cursor.moveToFirst()) return
             val statusColumn = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS)
-            if (statusColumn < 0 || cursor.getInt(statusColumn) != DownloadManager.STATUS_SUCCESSFUL) {
+            if (statusColumn < 0) return
+            val downloadStatus = cursor.getInt(statusColumn)
+            if (downloadStatus == DownloadManager.STATUS_PENDING ||
+                downloadStatus == DownloadManager.STATUS_RUNNING ||
+                downloadStatus == DownloadManager.STATUS_PAUSED) return
+            if (downloadStatus != DownloadManager.STATUS_SUCCESSFUL) {
                 Toast.makeText(this, "La descarga no terminó correctamente. Inténtalo otra vez.", Toast.LENGTH_LONG).show()
                 gamePrefs.edit().remove("pending_apk_download").apply()
                 return
