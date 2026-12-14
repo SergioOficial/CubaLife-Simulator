@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.6.3",
-  "message": "CubaLife 2.6.3: actualizador integrado estable y música ambiental al 82 %.",
+  "versionCode": 19,
+  "versionName": "2.6.4",
+  "message": "CubaLife 2.6.4: volumen ambiental al 82 % también para instalaciones que ya tenían el parche 7.",
   "downloadUrl": "https://github.com/SergioOficial/CubaLife-Simulator/releases/latest/download/cubalife.apk",
   "patchManifestUrl": "https://raw.githubusercontent.com/SergioOficial/CubaLife-Simulator/main/patches/manifest.json"
 }
