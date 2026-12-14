@@ -5,7 +5,7 @@ const WORLD_STORE='cubalife-world-calendar-v1',LEGACY_STORE='cubalife-world-lega
 let worldYear=Math.max(2026,Number(localStorage.getItem(WORLD_STORE)||2026)),worldLegacies=[];
 try{const savedLegacies=JSON.parse(localStorage.getItem(LEGACY_STORE)||'[]');if(Array.isArray(savedLegacies))worldLegacies=savedLegacies}catch(_){}
 const christmasPreview=()=>localStorage.getItem(CHRISTMAS_PREVIEW_STORE)==='1';
-const christmasUnlocked=()=>christmasPreview()||(new Date().getMonth()>11||(new Date().getMonth()===11&&new Date().getDate()>=24));
+const christmasUnlocked=()=>true;
 function saveWorld(){try{localStorage.setItem(WORLD_STORE,String(worldYear));localStorage.setItem(LEGACY_STORE,JSON.stringify(worldLegacies.slice(-250)))}catch(_){}}
 function rememberLegacy(){if(!p)return;const flags=p.flags||{},president=/presidente/i.test(p.job||''),famousCriminal=(p.path==='ilegal'&&(flags.crime||0)>=5)||/capo/i.test(p.job||''),leader=(flags.politics||0)>=4;
 if(!president&&!famousCriminal&&!leader)return;
