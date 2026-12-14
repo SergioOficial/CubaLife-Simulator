@@ -152,6 +152,12 @@ class MainActivity : Activity() {
 
     inner class AppBridge {
         @JavascriptInterface
+        fun getAppVersionCode(): Int {
+            val info = packageManager.getPackageInfo(packageName, 0)
+            return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) info.longVersionCode.toInt() else info.versionCode
+        }
+
+        @JavascriptInterface
         fun loadGameData(): String = gamePrefs.getString("lives_json", "") ?: ""
 
         @JavascriptInterface
