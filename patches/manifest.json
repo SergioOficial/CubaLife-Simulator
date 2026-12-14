@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "patches": [
     {
       "version": 1,
@@ -40,6 +40,12 @@
       "name": "Historias cubanas · Mundo vivo",
       "description": "40 acontecimientos nuevos de barrio, familia, escuela, trabajo, transporte, amistades y vida cotidiana. No se repiten hasta recorrer el conjunto.",
       "file": "patch-006.json"
+    },
+    {
+      "version": 7,
+      "name": "Música ambiental más alta",
+      "description": "Aumenta el volumen de la música ambiental sin cambiar su estilo ni el control para silenciar.",
+      "file": "patch-007.json"
     }
   ]
 }
