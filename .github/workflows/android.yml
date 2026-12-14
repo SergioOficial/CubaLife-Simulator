@@ -97,10 +97,10 @@ jobs:
           path: release/cubalife.apk
           if-no-files-found: error
       - name: Publish official version
-        if: startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '2.6.1'))
+        if: startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '2.6.2'))
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v2.6.1' }}
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v2.6.2' }}
           target_commitish: ${{ github.sha }}
           name: CubaLife ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'v2.6.1' }}
           files: release/cubalife.apk
