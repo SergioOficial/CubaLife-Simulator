@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.6.4",
-  "message": "CubaLife 2.6.4: volumen ambiental al 82 % también para instalaciones que ya tenían el parche 7.",
+  "versionCode": 20,
+  "versionName": "2.6.5",
+  "message": "CubaLife 2.6.5: el actualizador consulta la versión real instalada y gestiona descargas e instalación dentro de la app.",
   "downloadUrl": "https://github.com/SergioOficial/CubaLife-Simulator/releases/latest/download/cubalife.apk",
   "patchManifestUrl": "https://raw.githubusercontent.com/SergioOficial/CubaLife-Simulator/main/patches/manifest.json"
 }
